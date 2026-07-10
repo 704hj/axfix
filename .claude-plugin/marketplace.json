@@ -1,0 +1,14 @@
+{
+  "name": "axfix-marketplace",
+  "owner": {
+    "name": "704hj",
+    "url": "https://github.com/704hj"
+  },
+  "plugins": [
+    {
+      "name": "axfix",
+      "source": "./",
+      "description": "버그 수정 멘토 (주니어 학습용) — 읽기 전용 진단 → [직접 고치기/고쳐줘] 선택 → 커밋 메시지 자동 생성까지, 사고력을 기르는 버그 수정 워크플로"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "axfix",
+  "description": "버그 수정 멘토 (주니어 학습용) — 버그를 입력하면 읽기 전용 진단 후 [직접 고치기/고쳐줘]를 선택하게 하고, 커밋 메시지까지 자동 생성하는 학습형 버그 수정 워크플로",
+  "version": "0.1.0",
+  "author": {
+    "name": "704hj",
+    "url": "https://github.com/704hj"
+  },
+  "homepage": "https://github.com/704hj/axfix",
+  "repository": "https://github.com/704hj/axfix",
+  "license": "MIT",
+  "keywords": ["bugfix", "mentor", "learning", "junior-developer", "debugging"]
+}
